@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Mostafa Khaled 👋
 
-<!--
-**mostafamk77/mostafamk77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-end developer based in Cairo, Egypt. Information Systems graduate (2024, Modern Academy).
 
-Here are some ideas to get you started:
+## Skills
+- HTML5, CSS3, JavaScript
+- React.js, Bootstrap, Tailwind CSS
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Lens Photography Blog](https://github.com/mostafamk77/lens-photography-blog): Arabic (RTL) photography blog built with React 19 + Vite + React Router
+
+## Find me
+- LinkedIn: [mostafa-khaled-04a576408](https://www.linkedin.com/in/mostafa-khaled-04a576408)
